@@ -120,9 +120,13 @@
   <string name="license_setting_desc">Open-Source-Lizenzen</string>
   <string name="about_setting">App-Informatiounen</string>
   <string name="about_setting_desc">App-Infoen &amp; nëtzlech Linken</string>
+  <string name="onboarding_guide_active">Aféierungsguide weisen</string>
+  <string name="onboarding_guide_inactive">Aféierungsguide verstoppen</string>
+  <string name="toggle_guide_title">Aféierungsguide ëmschalten</string>
   <string name="cover_image_desc">Titelbild vum Buch</string>
   <string name="book_detail_header">Buchdetailer</string>
   <string name="back_button_desc">Zeréckgoen.</string>
+  <string name="share_intent_header">Deelen iwwer…</string>
   <string name="read_book_button">Ufänke mat Liesen</string>
   <string name="download_book_button">Eroflueden</string>
   <string name="download_started">Ugefaange mat eroflueden!</string>
