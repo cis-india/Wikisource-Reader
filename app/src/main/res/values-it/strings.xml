@@ -139,7 +139,7 @@
   <string name="back_button_desc">Indietro.</string>
   <string name="share_intent_header">Condividi con…</string>
   <string name="read_book_button">Inizia la lettura</string>
-  <string name="download_book_button">Download</string>
+  <string name="download_book_button">Scarica</string>
   <string name="download_started">Download iniziato!</string>
   <string name="book_synopsis">Riassunto del libro</string>
   <string name="book_synopsis_not_found">Non disponibile</string>
