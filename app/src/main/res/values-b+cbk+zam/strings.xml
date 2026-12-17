@@ -42,7 +42,7 @@
   <string name="tap_target_screen_title">Screen de %1$s</string>
   <string name="tap_target_screen_description">Navega na screen de %1$s</string>
   <string name="categories_header">Maga Categoria</string>
-  <string name="no_books_found_for_lang_and_cat">No hay available maga libro en lengauje %s para na este categoria.</string>
+  <string name="no_books_found_for_lang_and_cat">No hay obtenible libro na %s lenguaje para con este categoria.</string>
   <string name="sort_high_to_low">De alto hasta bajo popularidad</string>
   <string name="sort_low_to_high">De bajo hasta alto popularidad</string>
   <string name="sort_a_to_z">Titulo A hasta Z</string>
@@ -117,7 +117,7 @@
   <string name="amoled_theme_setting_enabled_desc">Desactiva Tema Escuro AMOLED</string>
   <string name="material_you_setting_disabled_desc">Activa Material You</string>
   <string name="material_you_setting_enabled_desc">Desactiva Material You</string>
-  <string name="material_you_error">Na devices de Android 12 o arriba lang available este funcion.</string>
+  <string name="material_you_error">Na maga device de Android 12 o arriba lang obtenible este funcionalidad.</string>
   <string name="miscellaneous_setting_header">Miscelaneos</string>
   <string name="license_setting">Licencia y Agredecimiento</string>
   <string name="license_setting_desc">Licencia de codigo abierto.</string>
@@ -134,7 +134,7 @@
   <string name="download_book_button">Man download</string>
   <string name="download_started">Ya principia el download!</string>
   <string name="book_synopsis">Sinopsis</string>
-  <string name="book_synopsis_not_found">Hende available</string>
+  <string name="book_synopsis_not_found">Hende obtenible</string>
   <string name="unknown_author_info">Desconocido Autor</string>
   <string name="editors_info">Maga Editor</string>
   <string name="translators_info">Maga Traductor</string>
@@ -226,8 +226,8 @@
   <string name="publication_error_network_timeout">Bien tarda responde el server.</string>
   <string name="publication_error_network_ssl_handshake">Tiene error de SSL el ya ocurri.</string>
   <string name="publication_error_network_unexpected">Un netweok error hende expectao el ya ocurri.</string>
-  <string name="publication_error_filesystem_not_found">No hay encontra un archivo.</string>
-  <string name="publication_error_filesystem_forbidden">Hende tu puede man access con este archivo.</string>
+  <string name="publication_error_filesystem_not_found">No hay encontra un file.</string>
+  <string name="publication_error_filesystem_forbidden">Hende permitido para man access con el file.</string>
   <string name="publication_error_filesystem_unexpected">Tiene error hende expectao na filesystem el ya ocurri.</string>
   <string name="publication_error_filesystem_insufficient_space">No hay mas bastante espacio na device.</string>
   <string name="publication_error_incorrect_credentials">Incorrecto el credenciales ya dale</string>
