@@ -38,7 +38,6 @@ import org.cis_india.wsreader.ui.theme.WikisourceReaderTheme
 import dagger.hilt.android.AndroidEntryPoint
 import androidx.navigation.NavController
 
-
 @AndroidEntryPoint
 class MainActivity : AppCompatActivity() {
     private lateinit var inAppUpdateManager: InAppUpdateManager
