@@ -41,6 +41,18 @@ android {
         //includeInBundle = false
     }
 
+    // "play" ships the Google Play in-app update flow; "fdroid" is free of
+    // proprietary Play libraries and uses a no-op updater instead.
+    flavorDimensions += "distribution"
+    productFlavors {
+        play {
+            dimension "distribution"
+        }
+        fdroid {
+            dimension "distribution"
+        }
+    }
+
     buildTypes {
         release {
             minifyEnabled true
@@ -49,7 +61,7 @@ android {
             // Rename the output apk file automatically.
             applicationVariants.all { variant ->
                 variant.outputs.each { output ->
-                    def name = "Wikisource-Reader-v${variant.versionName}.apk"
+                    def name = "Wikisource-Reader-v${variant.versionName}-${variant.flavorName}.apk"
                     output.outputFileName = name
                 }
             }
@@ -217,8 +229,9 @@ dependencies {
     implementation 'androidx.media3:media3-session:1.5.1'
 
     implementation("com.getkeepsafe.taptargetview:taptargetview:1.13.3")
-    implementation("com.google.android.play:app-update:2.1.0")
-    implementation("com.google.android.play:app-update-ktx:2.1.0")
+    // Play in-app updates: proprietary, so only in the "play" flavor.
+    playImplementation("com.google.android.play:app-update:2.1.0")
+    playImplementation("com.google.android.play:app-update-ktx:2.1.0")
 
     //implementation(platform("org.jetbrains.kotlin:kotlin-bom:2.1.21"))
 }

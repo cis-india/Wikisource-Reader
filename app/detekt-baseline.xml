@@ -3,6 +3,7 @@
   <ManuallySuppressedIssues/>
   <CurrentIssues>
     <ID>ComplexCondition:CategoryDetailScreen.kt$networkStatus == NetworkObserver.Status.Available &amp;&amp; i &gt;= state.items.size - 1 &amp;&amp; !state.endReached &amp;&amp; !state.isLoading</ID>
+    <ID>ComplexCondition:HomeScreen.kt$!loading &amp;&amp; !resultsState.endReached &amp;&amp; resultsState.error == null &amp;&amp; networkStatus == NetworkObserver.Status.Available</ID>
     <ID>ComplexCondition:HomeScreen.kt$networkStatus == NetworkObserver.Status.Available &amp;&amp; i &gt;= allBooksState.items.size - 1 &amp;&amp; !allBooksState.endReached &amp;&amp; !allBooksState.isLoading</ID>
     <ID>ComplexCondition:SectionDecoration.kt$SectionDecoration$pos != NO_POSITION &amp;&amp; listener.sectionTitle(pos) != "" &amp;&amp; (listener.isStartOfSection(pos) || isTopChild(child, children))</ID>
     <ID>ComplexCondition:Theme.kt$amoledTheme &amp;&amp; // Check if AMOLED theme is enabled (themeState == ThemeMode.Dark || themeState == ThemeMode.Auto &amp;&amp; darkTheme)</ID>
@@ -35,7 +36,7 @@
     <ID>LongMethod:EpubReaderFragment.kt$EpubReaderFragment$override fun onViewCreated(view: View, savedInstanceState: Bundle?)</ID>
     <ID>LongMethod:HomeScreen.kt$@Composable private fun AllBooksList( allBooksState: AllBooksState, networkStatus: NetworkObserver.Status, navController: NavController, onRetryClicked: () -&gt; Unit, onLoadNextItems: () -&gt; Unit )</ID>
     <ID>LongMethod:HomeScreen.kt$@Composable private fun SearchAppBar( onCloseIconClicked: () -&gt; Unit, onInputValueChange: (String) -&gt; Unit, text: String, onSearchClicked: () -&gt; Unit )</ID>
-    <ID>LongMethod:HomeScreen.kt$@Composable private fun SearchBookList(searchBarState: SearchBarState, navController: NavController)</ID>
+    <ID>LongMethod:HomeScreen.kt$@Composable private fun SearchBookList( searchBarState: SearchBarState, resultsState: SearchResultsState, networkStatus: NetworkObserver.Status, navController: NavController, onLoadNextItems: () -&gt; Unit )</ID>
     <ID>LongMethod:HomeScreen.kt$@Composable private fun TapTargetScope.HomeScreenScaffold( viewModel: HomeViewModel, networkStatus: NetworkObserver.Status, navController: NavController, sysBackButtonState: MutableState&lt;Boolean&gt;, showLanguageSheet: MutableState&lt;Boolean&gt;, showSortSheet: MutableState&lt;Boolean&gt; )</ID>
     <ID>LongMethod:HomeScreen.kt$@Composable private fun TapTargetScope.HomeTopAppBar( bookLanguage: BookLanguage, onSearchIconClicked: () -&gt; Unit, onLanguageIconClicked: () -&gt; Unit, onSortIconClicked: () -&gt; Unit )</ID>
     <ID>LongMethod:LibraryScreen.kt$@Composable private fun LibraryCard( title: String, author: String, href: String, cover: String?, mediaType: String, date: String, onReadClick: () -&gt; Unit, onDeleteClick: () -&gt; Unit, onRefreshClick: () -&gt; Unit, progression: Int )</ID>
@@ -235,7 +236,6 @@
     <ID>NewLineAtEndOfFile:HomeScreen.kt$org.cis_india.wsreader.ui.screens.home.composables.HomeScreen.kt</ID>
     <ID>NewLineAtEndOfFile:HomeViewModel.kt$org.cis_india.wsreader.ui.screens.home.viewmodels.HomeViewModel.kt</ID>
     <ID>NewLineAtEndOfFile:LibraryViewModel.kt$org.cis_india.wsreader.ui.screens.library.viewmodels.LibraryViewModel.kt</ID>
-    <ID>NewLineAtEndOfFile:MainActivity.kt$org.cis_india.wsreader.MainActivity.kt</ID>
     <ID>NewLineAtEndOfFile:MainModule.kt$org.cis_india.wsreader.di.MainModule.kt</ID>
     <ID>NewLineAtEndOfFile:MainScreen.kt$org.cis_india.wsreader.ui.screens.main.MainScreen.kt</ID>
     <ID>NewLineAtEndOfFile:MainViewModel.kt$org.cis_india.wsreader.MainViewModel.kt</ID>
@@ -300,6 +300,7 @@
     <ID>TooGenericExceptionCaught:MediaServiceFacade.kt$MediaServiceFacade$e: Exception</ID>
     <ID>TooGenericExceptionCaught:PublicationRetriever.kt$PublicationRetriever$e: Exception</ID>
     <ID>TooGenericExceptionCaught:ReaderViewModel.kt$ReaderViewModel$e: Exception</ID>
+    <ID>TooGenericExceptionCaught:SearchPagination.kt$SearchPagination$error: Exception</ID>
     <ID>TooGenericExceptionCaught:SearchPagingSource.kt$SearchPagingSource$e: Exception</ID>
     <ID>TooGenericExceptionCaught:TtsViewModel.kt$TtsViewModel$e: Exception</ID>
     <ID>TooGenericExceptionThrown:Bitmap.kt$throw Exception("Can't compress image to PNG")</ID>
