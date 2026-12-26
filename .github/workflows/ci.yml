@@ -25,7 +25,7 @@ jobs:
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
       - name: Build debug APK and run unit tests
-        run: ./gradlew :app:assembleDebug :app:testDebugUnitTest --stacktrace
+        run: ./gradlew :app:assemblePlayDebug :app:assembleFdroidDebug :app:testPlayDebugUnitTest --stacktrace
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -34,7 +34,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: app/build/outputs/apk/*/debug/*.apk
           if-no-files-found: error
 
   lint:
@@ -48,7 +48,7 @@ jobs:
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
       - name: Run ktlint, detekt and Android Lint
-        run: ./gradlew ktlintCheck detekt :app:lintDebug --continue --stacktrace
+        run: ./gradlew ktlintCheck detekt :app:lint --continue --stacktrace 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
