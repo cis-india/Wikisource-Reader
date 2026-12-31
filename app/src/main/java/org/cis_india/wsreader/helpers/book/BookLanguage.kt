@@ -73,6 +73,9 @@ sealed class BookLanguage(@StringRes val name: Int, val isoCode: String) {
     data object Kannada : BookLanguage(R.string.kannada_language_label, "kn")
 
     @Keep
+    data object Korean : BookLanguage(R.string.korean_language_label, "ko")
+
+    @Keep
     data object Malayalam : BookLanguage(R.string.malayalam_language_label, "ml")
 
     @Keep
